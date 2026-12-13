@@ -6,34 +6,6 @@
   "issues": 0,
   "days": [
     {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
-    {
       "date": "2025-12-14",
       "count": 0
     },
@@ -1488,16 +1460,20 @@
     {
       "date": "2026-12-12",
       "count": 0
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
     }
   ],
   "from": "2025-12-07",
-  "to": "2026-12-12",
+  "to": "2026-12-13",
   "repos": 24,
   "followers": 2,
   "source": "GitHub GraphQL / contributions visible to the workflow token",
   "other": 195,
-  "pushes": 6,
+  "pushes": 5,
   "events_capped": false,
-  "updated": "2026-12-12 22:29 UTC",
+  "updated": "2026-12-13 21:57 UTC",
   "username": "AbdouTrdFer"
 }
